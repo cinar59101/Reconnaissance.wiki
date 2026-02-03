@@ -171,6 +171,7 @@ Focus: Education • Ethics • Simplicity
 # 📌 Where to Go Next?
 
 Start here:
+
 ➡️ [OSINT Basics](https://github.com/cinar59101/Reconnaissance/wiki/%F0%9F%A7%A0-OSINT-Basics)
 
 ➡️ Username Reconnaissance
