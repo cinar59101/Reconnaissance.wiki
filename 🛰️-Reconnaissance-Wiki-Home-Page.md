@@ -33,7 +33,7 @@ Ethical and legal boundaries
 
 Beginner-friendly explanations
 
-# 🛠️ Tool Overview
+## 🛠️ Tool Overview
 
 What Reconnaissance does
 
@@ -43,7 +43,7 @@ Menu options explained
 
 How detection logic works
 
-# 🔍 Username Reconnaissance
+## 🔍 Username Reconnaissance
 
 What username enumeration means
 
@@ -53,7 +53,7 @@ How to interpret results
 
 Avoiding false positives
 
-# 🔐 OPSEC & Safety
+## 🔐 OPSEC & Safety
 
 Protecting your own identity
 
@@ -63,7 +63,7 @@ Student-friendly OPSEC tips
 
 Common mistakes to avoid
 
-# 🔄 Updates & Versioning
+## 🔄 Updates & Versioning
 
 Versioning system
 
@@ -73,7 +73,7 @@ Planned features
 
 Roadmap overview
 
-# 🛠️ What Is Reconnaissance?
+## 🛠️ What Is Reconnaissance?
 🔹 Short Definition
 
 Reconnaissance is a command-line OSINT tool that checks whether a username exists across multiple public platforms using safe and ethical techniques.
@@ -90,7 +90,7 @@ Beginner-friendly structure
 
 Cross-platform support (Windows, Linux, Termux)
 
-# ⚠️ Ethics & Legal Notice
+## ⚠️ Ethics & Legal Notice
 ❗ Important
 
 This project is intended for educational and ethical use only.
@@ -115,7 +115,7 @@ Academic and personal research
 
 You are responsible for how you use it.
 
-# 🎓 Who Is This Project For?
+## 🎓 Who Is This Project For?
 
 Reconnaissance is ideal for:
 
@@ -129,7 +129,7 @@ Anyone curious about digital footprints
 
 No advanced knowledge required — curiosity is enough.
 
-# ⚡ Quick Start
+## ⚡ Quick Start
 Requirements
 
 Python 3.9 or newer
@@ -145,7 +145,7 @@ Run the Tool
 
 You’ll be greeted with a simple menu designed for clarity and ease of use.
 
-# 🗺️ Roadmap (Overview)
+## 🗺️ Roadmap (Overview)
 Planned Improvements
 
 Improved auto-update system
@@ -158,7 +158,7 @@ Modular architecture
 
 Optional GUI (future goal)
 
-# 👤 Author & Project Info
+## 👤 Author & Project Info
 
 Author: cinar59101
 
