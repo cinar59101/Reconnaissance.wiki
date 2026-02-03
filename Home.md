@@ -66,7 +66,7 @@ python-whois
 
 requests
 
-## ## ▶️ 5. Usage
+## ▶️ 5. Usage
 python reconnaissance.py
 
 
@@ -76,7 +76,7 @@ Menu:
 [2] Check for updates
 [0] Exit
 
-## 🔍 ## 6. Username Reconnaissance
+## 🔍 6. Username Reconnaissance
 
 Checks whether a username exists on:
 
