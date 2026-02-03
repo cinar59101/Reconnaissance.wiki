@@ -114,7 +114,7 @@ Manual update required
 
 Auto-update is planned for v1.2.0.
 
-📁 ## 8. Project Structure
+## 📁 8. Project Structure
 Reconnaissance/
 │
 ├─ reconnaissance.py
@@ -122,7 +122,7 @@ Reconnaissance/
 ├─ LICENSE
 └─ README.md
 
-## ⚠️ ## 9. Legal Disclaimer
+##⚠️ 9. Legal Disclaimer
 
 This tool is for educational purposes only.
 
