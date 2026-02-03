@@ -4,7 +4,7 @@ Reconnaissance is a lightweight, educational OSINT CLI framework written in Pyth
 
 ⚠️ Educational & Ethical Use Only
 
-## 📌 ## 1. Introduction
+## 📌  1. Introduction
 
 Reconnaissance is an open-source OSINT (Open Source Intelligence) command-line tool designed for:
 
@@ -16,7 +16,7 @@ Building modular OSINT workflows
 
 This project is not intended for illegal activities.
 
-## 🎯 ## 2. Features
+## 🎯  2. Features
 
 Username reconnaissance
 
@@ -30,7 +30,7 @@ Update checking system
 
 Termux & Linux compatible
 
-## 🧠 ## 3. Roadmap
+## 🧠 3. Roadmap
 Current
 
 v1.1.x – Stability & UX
@@ -47,7 +47,7 @@ Modular OSINT engines
 
 Report system
 
-🛠️ ## 4. Installation
+## 🛠️ 4. Installation
 Linux / Termux
 git clone https://github.com/cinar59101/Reconnaissance.git
 cd Reconnaissance
