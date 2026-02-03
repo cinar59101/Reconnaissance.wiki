@@ -140,7 +140,7 @@ Windows, Linux, or Termux
 
 Run the Tool
 
-`**python reconnaissance.py**`
+`python reconnaissance.py`
 
 
 You’ll be greeted with a simple menu designed for clarity and ease of use.
@@ -171,6 +171,6 @@ Focus: Education • Ethics • Simplicity
 # 📌 Where to Go Next?
 
 Start here:
-➡️ OSINT Basics
+➡️ [text](url)
 ➡️ Username Reconnaissance
 ➡️ OPSEC & Privacy
