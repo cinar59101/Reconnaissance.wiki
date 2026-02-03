@@ -161,8 +161,11 @@ Optional GUI (future goal)
 # 👤 Author & Project Info
 
 Author: cinar59101
+
 Project Name: Reconnaissance
+
 Type: OSINT CLI Framework
+
 Focus: Education • Ethics • Simplicity
 
 # 📌 Where to Go Next?
