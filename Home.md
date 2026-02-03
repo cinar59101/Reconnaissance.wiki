@@ -1,4 +1,4 @@
-# 🛰️ # ### ## # Reconnaissance Wiki
+🛰️ Reconnaissance Wiki
 
 Reconnaissance is a lightweight, educational OSINT CLI framework written in Python.
 
